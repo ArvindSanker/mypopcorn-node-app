@@ -1,0 +1,20 @@
+{
+  "name": "MyPopcorn Rentals & Studios",
+  "short_name": "MyPopcorn",
+  "description": "Rent professional camera gear in Coimbatore. Book online, pick up in store.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#050505",
+  "theme_color": "#c81f26",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["shopping", "business"],
+  "lang": "en-IN"
+}

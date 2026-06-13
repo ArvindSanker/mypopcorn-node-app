@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MyPopcorn Rentals & Studios</title>
+<meta name="description" content="Rent professional camera gear in Coimbatore. Book online, pick up in store.">
+<meta name="theme-color" content="#c81f26">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="MyPopcorn">
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icons/icon.svg">
+<link rel="stylesheet" href="/styles.css">
+</head><body>
+<header class="top"><div class="brand">my<span>popcorn</span> Rentals & Studios</div><nav class="nav"><a onclick="home()">Home</a><a onclick="catalog()">Rentals</a><a>Studios</a><a onclick="bookings()">Bookings</a><a onclick="admin()">Admin</a><a onclick="signup()">Signup</a><button class="red" onclick="cart()">Cart (<span id="cartCount">0</span>)</button></nav></header>
+<main class="wrap" id="app"></main>
+<script src="/app.js"></script>
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/sw.js').catch(() => {});
+    });
+  }
+</script>
+</body></html>

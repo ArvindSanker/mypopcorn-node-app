@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="110" fill="#c81f26"/>
+  <!-- film strip holes top -->
+  <rect x="40" y="40" width="48" height="48" rx="10" fill="#8a1219"/>
+  <rect x="120" y="40" width="48" height="48" rx="10" fill="#8a1219"/>
+  <rect x="200" y="40" width="48" height="48" rx="10" fill="#8a1219"/>
+  <rect x="280" y="40" width="48" height="48" rx="10" fill="#8a1219"/>
+  <rect x="360" y="40" width="48" height="48" rx="10" fill="#8a1219"/>
+  <rect x="424" y="40" width="48" height="48" rx="10" fill="#8a1219"/>
+  <!-- film strip holes bottom -->
+  <rect x="40" y="424" width="48" height="48" rx="10" fill="#8a1219"/>
+  <rect x="120" y="424" width="48" height="48" rx="10" fill="#8a1219"/>
+  <rect x="200" y="424" width="48" height="48" rx="10" fill="#8a1219"/>
+  <rect x="280" y="424" width="48" height="48" rx="10" fill="#8a1219"/>
+  <rect x="360" y="424" width="48" height="48" rx="10" fill="#8a1219"/>
+  <rect x="424" y="424" width="48" height="48" rx="10" fill="#8a1219"/>
+  <!-- camera body -->
+  <rect x="88" y="130" width="336" height="252" rx="28" fill="#fff" opacity="0.95"/>
+  <!-- viewfinder notch -->
+  <rect x="160" y="108" width="90" height="36" rx="12" fill="#fff" opacity="0.95"/>
+  <!-- lens outer -->
+  <circle cx="256" cy="256" r="88" fill="#1a1a1a"/>
+  <!-- lens ring -->
+  <circle cx="256" cy="256" r="72" fill="#2a2a2a"/>
+  <!-- lens inner -->
+  <circle cx="256" cy="256" r="52" fill="#111"/>
+  <!-- lens shine -->
+  <circle cx="236" cy="236" r="18" fill="#fff" opacity="0.15"/>
+  <circle cx="244" cy="228" r="8" fill="#fff" opacity="0.25"/>
+  <!-- shutter button -->
+  <circle cx="388" cy="166" r="20" fill="#c81f26"/>
+  <circle cx="388" cy="166" r="14" fill="#e02a33"/>
+</svg>

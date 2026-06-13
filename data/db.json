@@ -1,0 +1,189 @@
+{
+  "settings": {
+    "termsVersion": "MPR-TC-1.0",
+    "storeOpen": "08:00",
+    "storeClose": "21:00"
+  },
+  "branches": [
+    {
+      "id": "coimbatore-main",
+      "name": "Coimbatore Main Branch",
+      "city": "Coimbatore",
+      "address": "MyPopcorn Rentals & Studios"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cameras",
+      "name": "Cameras",
+      "subcategories": [
+        "Mirrorless",
+        "Cinema",
+        "DSLR"
+      ]
+    },
+    {
+      "id": "lenses",
+      "name": "Lenses",
+      "subcategories": [
+        "Prime",
+        "Zoom",
+        "Wide Angle"
+      ]
+    },
+    {
+      "id": "audio",
+      "name": "Audio",
+      "subcategories": [
+        "Wireless Mic",
+        "Recorder"
+      ]
+    },
+    {
+      "id": "lighting",
+      "name": "Lighting",
+      "subcategories": [
+        "LED",
+        "Softbox"
+      ]
+    },
+    {
+      "id": "stabilizers",
+      "name": "Stabilizers",
+      "subcategories": [
+        "Gimbal",
+        "Tripod"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "sony-fx3",
+      "name": "Sony FX3",
+      "category": "cameras",
+      "subcategory": "Cinema",
+      "brand": "Sony",
+      "hourlyRate": 350,
+      "equipmentValue": 350000,
+      "discounts": {
+        "h24": 10,
+        "h48": 15,
+        "h72": 20
+      },
+      "image": "/images/camera.svg",
+      "rating": 4.8,
+      "specs": [
+        "Full-frame cinema camera",
+        "4K 120p",
+        "Low-light performance"
+      ],
+      "serials": [
+        {
+          "serial": "FX3A001",
+          "status": "available"
+        },
+        {
+          "serial": "FX3A002",
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "id": "canon-r5",
+      "name": "Canon R5",
+      "category": "cameras",
+      "subcategory": "Mirrorless",
+      "brand": "Canon",
+      "hourlyRate": 450,
+      "equipmentValue": 320000,
+      "discounts": {
+        "h24": 10,
+        "h48": 15,
+        "h72": 20
+      },
+      "image": "/images/camera.svg",
+      "rating": 4.7,
+      "specs": [
+        "45MP full-frame",
+        "8K video",
+        "IBIS"
+      ],
+      "serials": [
+        {
+          "serial": "R5C001",
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "id": "sony-24-70",
+      "name": "Sony 24-70mm GM II",
+      "category": "lenses",
+      "subcategory": "Zoom",
+      "brand": "Sony",
+      "hourlyRate": 250,
+      "equipmentValue": 190000,
+      "discounts": {
+        "h24": 10,
+        "h48": 15,
+        "h72": 20
+      },
+      "image": "/images/lens.svg",
+      "rating": 4.9,
+      "specs": [
+        "f/2.8",
+        "G Master",
+        "Full-frame"
+      ],
+      "serials": [
+        {
+          "serial": "L2470A01",
+          "status": "available"
+        },
+        {
+          "serial": "L2470A02",
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "id": "rode-wireless-go",
+      "name": "Rode Wireless GO II",
+      "category": "audio",
+      "subcategory": "Wireless Mic",
+      "brand": "Rode",
+      "hourlyRate": 150,
+      "equipmentValue": 35000,
+      "discounts": {
+        "h24": 10,
+        "h48": 15,
+        "h72": 20
+      },
+      "image": "/images/audio.svg",
+      "rating": 4.6,
+      "specs": [
+        "Dual wireless mic",
+        "Onboard recording"
+      ],
+      "serials": [
+        {
+          "serial": "RODE002",
+          "status": "available"
+        }
+      ]
+    }
+  ],
+  "users": [
+    {
+      "id": "demo-user",
+      "fullName": "Arjun Kumar",
+      "mobile": "+91 98765 43210",
+      "email": "arjun@example.com",
+      "password": "demo123",
+      "aadhaarNumber": "1234 5678 9010",
+      "kycStatus": "verified",
+      "role": "customer"
+    }
+  ],
+  "bookings": []
+}

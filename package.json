@@ -1,0 +1,17 @@
+{
+  "name": "mypopcorn-rentals-studios",
+  "version": "1.0.0",
+  "description": "Node.js MVP prototype for MyPopcorn Rentals & Studios customer app, website, admin and employee workflows.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "multer": "^1.4.5-lts.1",
+    "nanoid": "^5.0.7"
+  },
+  "devDependencies": {}
+}
